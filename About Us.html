@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Our Zoo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5; /* Light gray background color */
+        }
+        
+        header {
+            padding: 20px;
+            text-align: center;
+            background-color: #008080; /* Dark cyan header background color */
+            color: #fff; /* White text color */
+        }
+        
+        h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+        
+        section {
+            margin: 20px 0;
+        }
+        
+        section > div {
+            border: 4px solid #8a2be2; /* Dark orchid border color */
+            border-radius: 20px;
+            background-color: #ffd700; /* Gold background color */
+            padding: 30px;
+            margin: 0 10%;
+        }
+        
+        h2 {
+            font-size: 24px;
+            margin-top: 0;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer h4 {
+            margin: 0;
+            font-size: 14px; 
+        }
+        ul {
+            list-style-type: disc;
+        }
+        
+        li {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #009688;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin: 10px;
+        }
+
+        button:hover {
+            background-color: #00796b; 
+        }
+    </style>
+</head>
+<body>
+    <button onclick="goToHomePage()">Home</button>
+
+    <script>
+        function goToHomePage() {
+            window.location.href = "index.html"; 
+        }
+    </script>
+    <header>
+        <h1>Welcome to Our Zoo</h1>
+    </header>
+
+    <section>
+        <div>
+            <h2>Our Zoo's Journey</h2>
+            <p>Established in 1973, our zoo has grown from a modest collection of 300 animals to over 2,800 animals today. With an innovative open concept design, we provide a natural habitat for our diverse wildlife. Managed by Wildlife Reserves Singapore, we're recognized globally for our conservation efforts.</p>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <h2>Our Mission</h2>
+            <p>At Our Zoo, we're committed to fostering meaningful connections between people and wildlife. Through personal encounters, we inspire empathy and support for the conservation of nature and wildlife.</p>
+            <h2>Our Vision</h2>
+            <p>We aim to create transformative experiences that encourage people to protect and preserve the wonders of nature and wildlife for future generations.</p>
+            <h2>Our Values</h2>
+            <ul>
+                <li><b>Excellence</b>: We strive for the highest standards in everything we do.</li>
+                <li><b>Integrity</b>: We uphold honesty and fairness in all our interactions.</li>
+                <li><b>Collaboration</b>: We work together to achieve our goals and make a positive impact.</li>
+                <li><b>Stewardship</b>: We are dedicated to protecting and caring for nature and wildlife.</li>
+                <li><b>Hospitality</b>: We welcome visitors with warmth and hospitality, ensuring a memorable experience.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <h2>Meet Our Leadership</h2>
+            <ul>
+                <li><b>Chairman</b>: Mr Mahinda Rajapaksha</li>
+                <li><b>Deputy Chairman</b>: Mr Ajith</li>
+                <li><b>Executive Director</b>: Mr Mike Barclay</li>
+                <li><b>Director</b>: Mrs Geethika</li>
+                <li><b>Director</b>: Mr Sim Hwee Cher</li>
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <h4>&copy; 2024 Singapore Wildlife Foundation. All Rights Reserved.</h4>
+    </footer>
+</body>
+</html>
